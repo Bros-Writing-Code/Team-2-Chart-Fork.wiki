@@ -1,3 +1,3 @@
 Discussion of the architecture.
 
-Maybe a diagram goes here!
+A diagram goes here! Include all relevant information and the reasoning behind each decision made.
