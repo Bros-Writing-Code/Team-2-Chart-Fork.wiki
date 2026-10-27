@@ -1,5 +1,3 @@
-# Architecture
-
 The repo has two parts:
 
 - **`zing-plot-plus-plus`** is the charting library. It's a set of web components (custom HTML tags) and is published to npm as `bros-zing-plot-plus-plus`.
